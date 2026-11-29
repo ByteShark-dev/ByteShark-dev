@@ -27,11 +27,11 @@ Más de **3,000 descargas en Android**, soporte multiidioma y herramientas para 
 
 Aplicación de finanzas personales enfocada en administrar movimientos, billeteras, categorías, transferencias, movimientos recurrentes y objetivos financieros.
 
-Desarrollada como producto multiplataforma con especial atención a UX, validaciones, navegación y arquitectura mantenible.
+Producto multiplataforma de ByteShark, disponible para Android y iOS, con especial atención a UX, validaciones, navegación y arquitectura mantenible.
 
 `Flutter` `Dart` `Riverpod` `GoRouter` `Android` `iOS`
 
-[Google Play](LINK_PLAY_MINTY) · [App Store](LINK_APPSTORE_MINTY)
+[Sitio oficial](https://byteshark.app/minty-goals/) · [Google Play](https://play.google.com/store/apps/details?id=com.byteshark.mintygoals) · [App Store](https://apps.apple.com/mx/app/minty-goals/id6797151074)
 
 ---
 
