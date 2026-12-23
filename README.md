@@ -3,9 +3,9 @@
 **Software Developer · Mobile Apps · Web · AI & Automation**
 
 Soy **Angel Arenas Patiño**, desarrollador detrás de **ByteShark**.  
-Creo aplicaciones, plataformas web y sistemas de automatización enfocados en productos reales, negocios y experiencias digitales.
+Creo aplicaciones, plataformas web y sistemas de automatización enfocados en productos reales, negocios y experiencias digitales desde Celaya, Guanajuato, México.
 
-[Portfolio](https://byteshark-dev.github.io) · [LinkedIn](LINK_LINKEDIN) · [Google Play](LINK_GOOGLE_PLAY)
+[Portfolio](https://byteshark.app/) · [LinkedIn](https://www.linkedin.com/in/angel-arenas-pati%C3%B1o-534372402/) · [Google Play](https://play.google.com/store/apps/dev?id=7017575535426186313)
 
 ---
 
@@ -19,7 +19,7 @@ Más de **3,000 descargas en Android**, soporte multiidioma y herramientas para 
 
 `Flutter` `Dart` `Firebase` `AdMob` `IAP` `Android` `iOS`
 
-[Google Play](LINK_PLAY_APHIDEX) · [App Store](LINK_APPSTORE_APHIDEX) · [Data Repository](https://github.com/ByteShark-dev/Aphidex-Data)
+[Google Play](https://play.google.com/store/apps/details?id=com.byteshark.aphidex) · [App Store](https://apps.apple.com/mx/app/aphidex/id6766727089) · [Data Repository](https://github.com/ByteShark-dev/Aphidex-Data)
 
 ---
 
@@ -31,7 +31,7 @@ Producto multiplataforma de ByteShark, disponible para Android y iOS, con especi
 
 `Flutter` `Dart` `Riverpod` `GoRouter` `Android` `iOS`
 
-[Sitio oficial](https://byteshark.app/minty-goals/) · [Google Play](https://play.google.com/store/apps/details?id=com.byteshark.mintygoals) · [App Store](https://apps.apple.com/mx/app/minty-goals/id6797151074)
+[Sitio oficial](https://mintygoals.byteshark.app/) · [Google Play](https://play.google.com/store/apps/details?id=com.byteshark.mintygoals) · [App Store](https://apps.apple.com/mx/app/minty-goals/id6797151074)
 
 ---
 
@@ -43,7 +43,7 @@ Incluye desarrollo web, sistemas administrativos, automatizaciones, asistentes c
 
 `React` `JavaScript` `Python` `APIs` `Firebase` `Automation`
 
-[Portfolio](https://byteshark-dev.github.io)
+[Portfolio](https://byteshark.app/)
 
 ---
 
@@ -69,4 +69,4 @@ Incluye desarrollo web, sistemas administrativos, automatizaciones, asistentes c
 
 ### Contact
 
-[GitHub](https://github.com/ByteShark-dev) · [Website](https://byteshark-dev.github.io) · **byteshark098@gmail.com**
+[GitHub](https://github.com/ByteShark-dev) · [Website](https://byteshark.app/) · **contacto@byteshark.app** · [Instagram](https://www.instagram.com/byteshark.app/)
